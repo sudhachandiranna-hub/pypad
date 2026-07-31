@@ -2,6 +2,9 @@
 
 A Streamlit app for learning Python interactively, powered by a local Ollama model.
 
+<img width="1920" height="1020" alt="image" src="https://github.com/user-attachments/assets/2030d4af-672d-4562-beb9-86118685e064" />
+
+
 - **`learn_app.py`** — the main app: pick a topic from the sidebar and get a friendly, analogy-driven lesson streamed live from Ollama.
 - **`app.py`** — the original code-editor app: run/edit sample code per topic, plus an Ollama-powered "Fix Error" debug assistant.
 
